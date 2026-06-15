@@ -1,0 +1,800 @@
+    /* -------------------------------------------------------
+       RESET & BASE
+       On supprime les marges par défaut du navigateur et on
+       choisit une police lisible pour tout le site.
+    ------------------------------------------------------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box; /* le padding ne s'ajoute pas à la largeur */
+    }
+
+    body {
+      font-family: Georgia, serif;
+      background: #f5f0e8;
+      color: #222;
+    }
+
+
+    /* -------------------------------------------------------
+       BARRE DE NAVIGATION
+       Position fixe en haut : elle reste visible en scrollant.
+       Les liens sont alignés horizontalement avec flexbox.
+    ------------------------------------------------------- */
+    nav {
+      position: sticky;        /* reste en haut même quand on défile */
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #2d4a3e; /* couleur de fond */
+      padding: 1rem 2rem;
+      z-index: 10;           /* passe au-dessus du reste de la page */
+      display: flex;
+      align-items: center;
+    }
+
+    /* Logo à gauche */
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      color: #f5f0e8;
+      flex-shrink: 0;
+      transition: opacity 0.2s;
+    }
+
+    .nav-logo:hover {
+      opacity: 0.8;
+    }
+
+    .nav-logo-text {
+      font-family: Georgia, serif;
+      font-size: 1.1rem;
+      letter-spacing: 0.12em;
+      color: #e8b96a;
+    }
+
+    /* Liste des liens de navigation */
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      height: 60px;
+      align-items: center;
+      flex: 1;
+    }
+
+    /* Style de chaque lien */
+    nav a {
+      color: #f5f0e8;
+      text-decoration: none;  /* supprime le soulignement */
+      font-size: 1rem;
+      letter-spacing: 0.05em;
+    }
+
+    /* Effet au survol d'un lien */
+    nav a:hover {
+      color: #e8b96a;  
+      text-decoration: underline;       /* change la couleur au passage de la souris */
+    }
+
+
+    /* -------------------------------------------------------
+       SECTIONS DE CONTENU
+       Chaque section occupe toute la hauteur de l'écran (100vh).
+       L'image de fond est définie directement sur l'élément
+       via une classe spécifique (voir plus bas).
+    ------------------------------------------------------- */
+    section {
+      min-height: 100vh;          /* hauteur minimale = hauteur de l'écran */
+      display: flex;
+      align-items: center;        /* centre le contenu verticalement */
+      justify-content: center;    /* centre le contenu horizontalement */
+      padding: 80px 50px 40px;    /* 80px en haut pour ne pas être masqué par la nav */
+
+      /* L'image de fond couvre toute la section */
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed; /* effet parallaxe simple */
+    }
+
+    /* --- Images de fond : à remplacer par vos propres URLs --- */
+
+    .section-intro {
+      background-image: url(https://focus.telerama.fr/2021/11/07/0/0/1366/768/1200/0/60/0/6a1d863_1636279567926-gang-0.jpg);
+    }
+    .section-1 {
+      background-image: url(https://i0.wp.com/maze.fr/wp-content/uploads/2025/05/carte-postale.jpg?fit=1200%2C648&ssl=1);
+    }
+
+    .section-2 {
+      background-image: url(https://www.studiodesursulines.com/wp-content/uploads/2020/10/hauru-sophie.jpg);
+    }
+
+    .section-3 {
+      background-image: url(https://www.radiofrance.fr/pikapi/images/8468653a-f92a-4288-888f-336592ce37db/1200x680?webp=false);
+    }
+    .hero-ghibli {
+      background-image: url(image/Totoro.jpg);
+    }
+
+
+    /* -------------------------------------------------------
+       CADRE DE CONTENU SEMI-TRANSPARENT
+       Ce cadre blanc semi-transparent se pose par-dessus
+       l'image de fond pour rendre le texte lisible.
+    ------------------------------------------------------- */
+    .cadre {
+      background-color: rgba(255, 255, 255, 0.80); /* blanc à 80% d'opacité */
+      padding: 50px 60px;
+      max-width: 1000px;           /* largeur maximale du cadre */
+      width: 100%;
+
+      /* Coins arrondis */
+      border-radius: 10px;
+
+      /* Ombre portée pour donner de la profondeur */
+      box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.20),   /* ombre principale */
+        0 1px 4px  rgba(0, 0, 0, 0.10);   /* ombre subtile en dessous */
+    }
+
+    /* Titre de chaque section */
+    .cadre h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #1a1a2e;
+      text-align: center;     /* centre le titre horizontalement */
+    }
+
+    /* Texte de chaque section */
+    .cadre p {
+      font-size: 1.05rem;
+      line-height: 1.75;          /* espacement entre les lignes */
+      color: #333333;
+      text-align: center;
+    }
+    
+
+
+    /* -------------------------------------------------------
+       FOOTER (PIED DE PAGE)
+       Bande sombre en bas de la page avec texte centré.
+    ------------------------------------------------------- */
+    footer {
+      background-color: #2d4a3e;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+    }
+
+    /* Lien dans le footer */
+    footer a {
+      color: #e8b96a;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+    
+    /* FLIPPING CARD GAME */
+ 
+.cards-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 50px auto;
+  max-width: 5000px;
+}
+ 
+.card {
+  perspective: 1000px;
+  width: 300px;
+  height: 300px;
+}
+ 
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  cursor: pointer;
+}
+ 
+.card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+ 
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  font-family: sans-serif;
+  font-size: 18px;
+  padding: 20px;
+}
+ 
+.card-front {
+  background: #2d4a3e;
+  color: white;
+}
+ 
+ 
+.card-back {
+  background: #ffd9f3;
+  color: white;
+  transform: rotateY(180deg);
+  
+}
+
+#grand {
+  max-width: 1000px;
+}
+#moyen {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* carousel */
+
+div#slider figure {
+  position: relative;
+  width: 500%;
+  margin: 0;
+  padding: 0;
+  font-size: 0;
+  left: 0;
+  text-align: left;
+  animation: 30s slidy infinite;
+}
+
+div#slider figure img { width: 20%; height: auto; float: left; }
+
+div#slider { width: 80%; max-width: auto; overflow: hidden }
+
+@keyframes slidy {
+  0% { left: 0%; }
+  20% { left: 0%; }
+  25% { left: -100%; }
+  45% { left: -100%; }
+  50% { left: -200%; }
+  70% { left: -200%; }
+  75% { left: -300%; }
+  95% { left: -300%; }
+  100% { left: -400%; }
+}
+/* -------------------------------------------------------
+       SECTION 4 — CADRE ÉLARGI POUR LE CARROUSEL
+    ------------------------------------------------------- */
+    .cadre--large {
+      max-width: 550px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+ 
+    /* -------------------------------------------------------
+       CARROUSEL ÉVÉNEMENTS
+    ------------------------------------------------------- */
+    .carousel-evenements {
+      position: relative;
+      width: 100%;
+      border-radius: 8px;
+      overflow: hidden;
+      margin-top: 24px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.18);
+    }
+    .section-2 {
+  overflow: hidden;
+}
+ 
+    /* Conteneur des slides — seule la slide .active est visible */
+    .carousel-track {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #111;
+    }
+ 
+    .carousel-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+      pointer-events: none;
+    }
+ 
+    .carousel-slide.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+ 
+    .carousel-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+ 
+    /* Légende superposée sur l'image */
+    .carousel-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 20px 24px;
+      background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, transparent 100%);
+      color: white;
+    }
+ 
+    .carousel-tag {
+      display: inline-block;
+      background:#2d4a3e;
+      color: white;
+      font-size: 0.75rem;
+      font-weight: bold;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 20px;
+      margin-bottom: 8px;
+    }
+    .carousel-caption h3 {
+      font-size: 1.3rem;
+      margin-bottom: 4px;
+      text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+    }
+ 
+    .carousel-caption p {
+      font-size: 0.9rem;
+      opacity: 0.85;
+      color: white;
+      line-height: 1.4;
+    }
+ 
+    /* Boutons précédent / suivant */
+    .carousel-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255,255,255,0.20);
+      backdrop-filter: blur(4px);
+      border: none;
+      color: white;
+      font-size: 2.2rem;
+      line-height: 1;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      cursor: pointer;
+      transition: 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+    }
+ 
+    .carousel-btn:hover {
+      background: rgba(255,255,255,0.45);
+    }
+ 
+    .carousel-btn--prev { left: 12px; }
+    .carousel-btn--next { right: 12px; }
+ 
+    /* Points indicateurs */
+    .carousel-dots {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 0 4px;
+      background: rgba(255,255,255,0.85);
+    }
+ 
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #aaa;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.3s;
+    }
+ 
+    .dot.active {
+      background: #35807E;
+      transform: scale(1.25);
+    }
+ 
+/* -------------------------------------------------------
+   CARTES PERSONNAGES — CHIHIRO
+------------------------------------------------------- */
+.personnages-container {
+  justify-content: center;
+  gap: 16px;
+  margin: 20px auto 10px;
+}
+ 
+.card-perso {
+  width: 160px;
+  height: 240px;
+}
+ 
+.card-front-perso {
+  border-radius: 12px;
+  position: absolute;
+  overflow: hidden;
+  justify-content: flex-end;
+  align-items: flex-end;
+  padding: 0;
+  background-color: #1a1a2e;
+}
+ 
+/* Dégradé en bas pour lisibilité du nom */
+.card-front-perso::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: linear-gradient(to top, rgba(0,0,0,0.75), transparent);
+  border-radius: 0 0 12px 12px;
+  pointer-events: none;
+}
+ 
+.card-perso-label {
+  position: absolute;
+  z-index: 2;
+  width: 100%;
+  text-align: center;
+  padding: 10px 8px;
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  font-weight: normal;
+  letter-spacing: 0.1em;
+  color: #f5f0e8;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.8);
+}
+ 
+.card-back-perso {
+  background: #1a2e25;
+  border-radius: 12px;
+  border: 1px solid rgba(201,168,76,0.2);
+}
+ 
+.card-back-perso p {
+  font-size: 0.82rem !important;
+  line-height: 1.6 !important;
+  color: #f5f0e8 !important;
+  text-align: center !important;
+  margin: 0 !important;
+}
+ * -------------------------------------------------------
+   HERO — PLEIN ÉCRAN GHIBLI STUDIO
+------------------------------------------------------- */
+.hero-ghibli {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  padding: 0 0 80px 80px;
+  background-image: url('https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/1e43276a-e535-4c7e-8d66-9c4d26c42a62/dgq0oa8-bc64e8c0-0282-4c41-bb80-32abde4e2db6.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzFlNDMyNzZhLWU1MzUtNGM3ZS04ZDY2LTljNGQyNmM0MmE2MlwvZGdxMG9hOC1iYzY0ZThjMC0wMjgyLTRjNDEtYmI4MC0zMmFiZGU0ZTJkYjYuanBnIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.D-TmmpPvxIYAMmPjLdFqEcQevCh8QGlOW3A3V0DqjVc');
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+
+/* Dégradé sombre sur la gauche + bas pour lisibilité du texte */
+.hero-ghibli-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(10,30,20,0.85) 0%, rgba(10,30,20,0.4) 55%, transparent 100%),
+    linear-gradient(to top, rgba(10,30,20,0.7) 0%, transparent 50%);
+  z-index: 0;
+}
+ 
+.hero-ghibli-content {
+  position: absolute;
+  z-index: 1;
+  max-width: 600px;
+}
+ 
+/* Petit label en haut */
+.hero-ghibli-eyebrow {
+  font-family: Georgia, serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(232, 185, 106, 0.85);
+  margin-bottom: 1rem;
+  display: block;
+}
+ 
+/* Grand titre principal */
+.hero-ghibli-titre {
+  font-family: Georgia, serif;
+  font-size: clamp(4rem, 9vw, 7.5rem);
+  font-weight: normal;
+  color: #ffffff;
+  line-height: 0.95;
+  letter-spacing: -0.01em;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 4px 30px rgba(0,0,0,0.5);
+}
+ 
+/* Description sous le titre */
+.hero-ghibli-desc {
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: rgba(245, 240, 232, 0.75);
+  margin-bottom: 2.2rem;
+  max-width: 420px;
+  text-align: left !important;
+}
+ 
+/* Boutons */
+.hero-ghibli-btns {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  
+}
+ 
+.hero-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  font-family: Georgia, serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+ 
+.hero-btn-primary {
+  background: #2d4a3e;
+  color: #e8b96a;
+  border: 1px solid #2d4a3e;
+}
+ 
+.hero-btn-primary:hover {
+  background: #e8b96a;
+  color: #1a2e25;
+  border-color: #e8b96a;
+}
+ 
+.hero-btn-secondary {
+  background: transparent;
+  color: #f5f0e8;
+  border: 1px solid rgba(245,240,232,0.4);
+}
+ 
+.hero-btn-secondary:hover {
+  background: rgba(245,240,232,0.1);
+  border-color: #f5f0e8;
+}
+ 
+/* Date en bas à droite */
+.hero-ghibli-date {
+  position: absolute;
+  bottom: 32px;
+  right: 48px;
+  z-index: 1;
+  font-family: Georgia, serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(245,240,232,0.4);
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+ 
+/* -------------------------------------------------------
+   SECTION PRINCESSE MONONOKÉ — STYLE ÉDITORIAL
+------------------------------------------------------- */
+.mono-section {
+  min-height: 100vh;
+  background-color: #1a3020;
+  display: block;
+  padding: 0;
+  background-image: none;
+}
+ 
+/* HERO */
+.mono-hero {
+  position: relative;
+  height: 55vh;
+  min-height: 340px;
+  background-image: url('https://www.radiofrance.fr/pikapi/images/8468653a-f92a-4288-888f-336592ce37db/1200x680?webp=false');
+  background-size: cover;
+  background-position: center 20%;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 48px 36px;
+  overflow: hidden;
+}
+ 
+.mono-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(10,30,15,0.1) 0%,
+    rgba(10,30,15,0.6) 60%,
+    rgba(26,48,32,1) 100%
+  );
+}
+ 
+.mono-hero-text {
+  position: relative;
+  z-index: 1;
+}
+ 
+.mono-eyebrow {
+  font-family: Georgia, serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(245,240,232,0.7);
+  margin-bottom: 0 !important;
+  text-align: left !important;
+  line-height: 1 !important;
+}
+ 
+.mono-titre {
+  font-family: Georgia, serif;
+  font-size: clamp(3.5rem, 10vw, 6.5rem);
+  font-weight: normal;
+  color: #ffffff;
+  line-height: 0.9;
+  letter-spacing: -0.01em;
+  margin-bottom: 14px;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+ 
+.mono-meta {
+  font-family: Georgia, serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.05em;
+  color: rgba(245,240,232,0.6);
+  text-align: left !important;
+  margin-bottom: 0 !important;
+  line-height: 1 !important;
+}
+ 
+/* Ligne séparatrice */
+.mono-hero-text::after {
+  content: '';
+  display: block;
+  width: 200px;
+  height: 1px;
+  background: rgba(245,240,232,0.25);
+  margin-top: 16px;
+}
+ 
+/* SYNOPSIS */
+.mono-synopsis {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  padding: 36px 48px;
+  background: #1e3826;
+}
+ 
+.mono-affiche {
+  flex-shrink: 0;
+  width: 110px;
+}
+ 
+.mono-affiche img {
+  width: 100%;
+  border-radius: 4px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+  display: block;
+}
+ 
+.mono-synopsis-texte {
+  flex: 1;
+}
+ 
+.mono-credit {
+  font-family: Georgia, serif;
+  font-size: 0.82rem !important;
+  color: rgba(232,185,106,0.85) !important;
+  text-align: left !important;
+  margin-bottom: 8px !important;
+  line-height: 1.5 !important;
+}
+ 
+.mono-desc {
+  font-family: Georgia, serif;
+  font-size: 0.9rem !important;
+  line-height: 1.8 !important;
+  color: rgba(245,240,232,0.75) !important;
+  text-align: left !important;
+  margin-top: 10px !important;
+  margin-bottom: 0 !important;
+}
+
+.mono-avis {
+  font-family: Georgia, serif;
+  font-size: 1.5rem !important;
+  line-height: 1.8 !important;
+  color: rgba(232,185,106,0.85) !important;
+  text-align: center !important;
+  margin-top: 10px !important;
+  margin-bottom: 0px !important;
+}
+
+.mono-avis-texte {
+  font-family: Georgia, serif;
+  font-size: 0.9rem !important;
+  line-height: 1.8 !important;
+  color: rgba(245,240,232,0.75) !important;
+  text-align: center !important;
+  margin-top: 10px !important;
+  margin-bottom: 0 !important;
+  padding: 30px 50px 40px;
+
+}
+/* GRILLE D'IMAGES 3 colonnes */
+.mono-grille {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 4px 0;
+  background: #1a3020;
+}
+ 
+.mono-grille img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  transition: opacity 0.3s;
+}
+ 
+.mono-grille img:hover {
+  opacity: 0.85;
+}
+ 
+/* CITATION */
+.mono-citation {
+  background: #1e3826;
+  text-align: center;
+  padding: 40px 48px;
+  border-top: 1px solid rgba(245,240,232,0.08);
+}
+ 
+.mono-citation p {
+  font-family: Georgia, serif;
+  font-size: 1.2rem !important;
+  font-style: italic;
+  color: #f5f0e8 !important;
+  margin-bottom: 12px !important;
+  line-height: 1.6 !important;
+}
+ 
+.mono-citation span {
+  font-family: Georgia, serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: rgba(232,185,106,0.7);
+}
+ 

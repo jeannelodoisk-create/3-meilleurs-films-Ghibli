@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<!-- Indique au navigateur qu’il s’agit d’un document HTML5.
+     Cette ligne est obligatoire et doit toujours être la première -->
+
+<html lang="fr">
+<!-- Balise principale qui contient tout le document HTML.
+     L’attribut lang précise la langue principale du contenu -->
+
+<head>
+    <!-- Le <head> regroupe les informations « invisibles » de la page :
+         configuration, métadonnées, liens vers des fichiers externes -->
+
+    <meta charset="UTF-8">
+    <!-- Définit l’encodage des caractères en UTF-8.
+         Permet d’afficher correctement les accents et caractères spéciaux -->
+
+    <title>Les 3 Meilleurs Films Ghibli</title>
+    <!-- Titre de la page.
+         Il apparaît dans l’onglet du navigateur et dans les favoris -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Lien vers un fichier CSS externe.
+         Permet de gérer l’apparence de la page (couleurs, tailles, disposition) -->
+
+</head>
+
+
+<body id="haut">
+ 
+
+    <!-- Le <body> contient tout le contenu visible de la page
+         (texte, images, liens, formulaires, etc.) -->
+
+  <!-- ============================================================
+       BARRE DE NAVIGATION
+       Contient les liens vers chaque section de la page.
+       Les ancres (#section-1 etc.) font défiler jusqu'à la section.
+  ============================================================ -->
+ <nav>
+    <a href="#haut" class="nav-logo" aria-label="Retour en haut">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 70" width="42" height="42" fill="#f5f0e8">
+        <ellipse cx="30" cy="42" rx="20" ry="22"/>
+        <ellipse cx="18" cy="18" rx="5" ry="9" transform="rotate(-10 18 18)"/>
+        <ellipse cx="42" cy="18" rx="5" ry="9" transform="rotate(10 42 18)"/>
+        <ellipse cx="30" cy="26" rx="16" ry="14"/>
+        <ellipse cx="24" cy="23" rx="4" ry="4.5" fill="#2d4a3e"/>
+        <ellipse cx="36" cy="23" rx="4" ry="4.5" fill="#2d4a3e"/>
+        <circle cx="25.5" cy="21.5" r="1.5" fill="white"/>
+        <circle cx="37.5" cy="21.5" r="1.5" fill="white"/>
+        <ellipse cx="30" cy="28" rx="2" ry="1.2" fill="#2d4a3e"/>
+        <line x1="14" y1="27" x2="26" y2="28.5" stroke="#2d4a3e" stroke-width="1"/>
+        <line x1="14" y1="30" x2="26" y2="29.5" stroke="#2d4a3e" stroke-width="1"/>
+        <line x1="34" y1="28.5" x2="46" y2="27" stroke="#2d4a3e" stroke-width="1"/>
+        <line x1="34" y1="29.5" x2="46" y2="30" stroke="#2d4a3e" stroke-width="1"/>
+        <ellipse cx="30" cy="48" rx="11" ry="12" fill="rgba(255,255,255,0.15)"/>
+        <circle cx="26" cy="45" r="2" fill="#2d4a3e" opacity="0.4"/>
+        <circle cx="30" cy="44" r="2" fill="#2d4a3e" opacity="0.4"/>
+        <circle cx="34" cy="45" r="2" fill="#2d4a3e" opacity="0.4"/>
+        <circle cx="28" cy="49" r="2" fill="#2d4a3e" opacity="0.4"/>
+        <circle cx="32" cy="49" r="2" fill="#2d4a3e" opacity="0.4"/>
+      </svg>
+      <span class="nav-logo-text">Ghibli</span>
+    </a>
+    <ul>
+      <li><a href="#intro">À propos</a></li>
+      <li><a href="#section-1">Le Voyage de Chihiro</a></li>
+      <li><a href="#section-2">Le Château Ambulant</a></li>
+      <li><a href="#section-3">Princesse Mononoké</a></li>
+    </ul>
+  </nav>
+ 
+ 
+  <!-- ============================================================
+       HERO — PLEIN ÉCRAN STYLE GHIBLI STUDIO'S
+  ============================================================ -->
+  <section class="hero-ghibli">
+    <div class="hero-ghibli-overlay"></div>
+    <div class="hero-ghibli-content">
+      <p class="hero-ghibli-eyebrow">Les 3 meilleurs film de</p>
+      <h1 class="hero-ghibli-titre">Ghibli<br>Studio's</h1>
+      <p class="hero-ghibli-desc">
+        Une plongée dans l'univers magique de Hayao Miyazaki. <br>
+        Les trois films qui ont redéfini le cinéma d'animation mondial.
+      </p>
+      <div class="hero-ghibli-btns">
+        <a href="#section-intro" class="hero-btn hero-btn-primary">Découvrir</a>
+        <a href="#section-1" class="hero-btn hero-btn-secondary">Les films</a>
+      </div>
+    </div>
+    <div class="hero-ghibli-date">Fondé en 1985 · Tokyo, Japon</div>
+  </section>
+ 
+  <!-- ============================================================
+       SECTION INTRO — À PROPOS
+  ============================================================ -->
+  <section id="section-intro" class="section-intro">
+    <div class="cadre cadre-intro">
+      <h1>L'univers Studio Ghibli</h1>
+      <p class="intro-subtitle">Trois chefs-d'œuvre signés Hayao Miyazaki</p>
+      <div class="intro-texte">
+        <p>
+          Fondé en 1985 par Hayao Miyazaki et Isao Takahata, le Studio Ghibli est devenu l'un des studios d'animation les plus admirés au monde. Ses films se distinguent par une animation entièrement dessinée à la main, des univers foisonnants inspirés du folklore japonais, et des héroïnes fortes qui grandissent face à l'adversité.
+        </p>
+        <p>
+          Cette page est un hommage personnel aux trois films qui m'ont le plus marquée — trois œuvres qui parlent de transformation, de courage et du rapport entre l'humain et la nature.
+        </p>
+      </div>
+ 
+      <!-- Citation d'intro -->
+      <blockquote class="citation">
+        <p>« On ne peut pas vivre dans la tristesse. »</p>
+        <cite>Chihiro, <em>Le Voyage de Chihiro</em></cite> <br>
+      </blockquote>
+ 
+      <!-- Petites stats -->
+      <div class="stats-container">
+        <div class="stat">
+          <span class="stat-number">3</span>
+          <span class="stat-label">Films cultes</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">1985</span>
+          <span class="stat-label">Fondation du studio</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">1</span>
+          <span class="stat-label">Oscar remporté</span>
+        </div>
+      </div>
+    </div>
+  </section>
+ 
+ 
+
+
+  <!-- ============================================================
+       SECTION 1
+       id="section-1" permet au lien de navigation de pointer ici.
+       La classe "section-1" applique l'image de fond correspondante.
+  ============================================================ -->
+  
+  <section id="section-1" class="section-1">
+
+    <!-- Cadre semi-transparent posé sur l'image -->
+    <div class="cadre">
+      <h2>Le voyage de Chihiro </h2>
+      <p><strong>
+        Chihiro,<br>
+      </strong>
+        Une fillette de dix ans, se retrouve piégée dans un monde mystérieux peuplé de dieux et d'esprits après que ses parents ont été transformés en cochons. Pour les sauver, elle doit travailler dans les thermes de la sorcière Yubaba et apprendre le courage, l'identité et la solidarité.
+      </p>
+      <br>
+      <div class="cadre">
+        <p><strong>
+        "Voici une des chanson du film que je préfère". 
+        <br>
+        <iframe 
+data-testid="embed-iframe" 
+style="border-radius:12px" 
+src="https://open.spotify.com/embed/track/7cx8LQLOL4J1F0WyOehlVc?utm_source=generator&theme=0" 
+width="50%" 
+height="152" 
+frameBorder="0" 
+allowfullscreen="" 
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" 
+loading="lazy">
+</iframe>
+<br>
+        </strong>
+      </p>
+      </div>
+      <p><br>
+        Considéré comme le plus grand film d'animation de tous les temps, Le Voyage de Chihiro est une plongée poétique dans le folklore japonais. Miyazaki y explore la transition de l'enfance vers l'âge adulte à travers un voyage initiatique inoubliable, porté par des décors d'une richesse visuelle époustouflante.<br>
+        <br>
+        🎌 2001 <br>
+        ⏱ 2h 05min <br>
+        🏆 Oscar du meilleur film d'animation
+        <a><br>
+        
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/reSjc_0bNyk?si=q8GdiRUDVyfp5iJQ&amp;start=14" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        
+      </a>
+        </a>
+      </p><br>
+      <p><strong>
+        Voici pourquoi Le Voyage de Chihiro est le meilleur film Ghibli
+      </strong>
+      </p>
+      
+    <!-- FLIPPING CARD GAME -->
+ <div class="cards-container">
+                        <div class="card">
+                            <div class="card-inner">
+                                <div class="card-front">
+                                    <h3>Argument n°1</h3>
+                                </div>
+                            <div class="card-back">
+                        <p><strong>Il y a une richesse visuelle inégalée</strong> Chaque plan est dessiné à la main avec un niveau de détail fou ; les thermes de Yubaba, la mer de nuit, le train sur l'eau. C'est souvent considéré comme le sommet technique de l'animation japonaise traditionnelle.</p>
+                    </div>
+                </div>
+                </div>
+ 
+                    <div class="card">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <h3>Argument n°2</h3>
+                            </div>
+                        <div class="card-back">
+                    <p><strong>Il y a univers mythologique cohérent</strong> Miyazaki puise dans le shinto et le folklore japonais pour construire un monde qui a ses propres règles, sa propre logique. On ne t'explique rien — on te plonge dedans, et ça marche.</p>
+                </div>
+                </div>
+             </div>
+ 
+                    <div class="card">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <h3>Argument n°3</h3>
+                            </div>
+                        <div class="card-back">
+                     <p><strong>Le personnage qui grandit vraiment</strong> Chihiro part peureuse, pleurnicharde, dépendante — et elle revient courageuse, généreuse, autonome. C'est l'un des arcs de transformation les plus crédibles du cinéma d'animation.</p>
+                </div>
+                </div>
+            </div>
+ 
+                    <div class="card">
+                        <div class="card-inner">
+                            <div class="card-front">
+                                <h3>Argument n°4 </h3>
+                            </div>
+                        <div class="card-back">
+                    <p><strong>Un film qui parle à tous les âges</strong> Enfant, tu vis l'aventure. Adulte, tu vois la critique du capitalisme (Yubaba = le patron qui t'exploite), la perte d'identité au travail, la nostalgie de l'innocence.</p>
+                </div>
+                </div>
+            </div>
+        </div>
+
+ <!-- PERSONNAGES -->
+      <br>
+      <p><strong>Les personnages du film</strong></p>
+ 
+      <div class="cards-container personnages-container">
+ 
+        <div class="card card-perso">
+          <div class="card-inner">
+            <div class="card-front card-front-perso" style="background-image: url(image/Chihiro.webp); background-size: cover; background-position: center top;">
+              <div class="card-perso-label">Chihiro</div>
+            </div>
+            <div class="card-back card-back-perso">
+              <p><strong>🌸 Chihiro</strong><br>Fillette de 10 ans courageuse et déterminée. Au fil du film, elle grandit, apprend à travailler dur et retrouve sa propre identité face à l'adversité.</p>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="card card-perso">
+          <div class="card-inner">
+            <div class="card-front card-front-perso" style="background-image: url(image/Haku_6.webp); background-size: cover; background-position: center top;">
+              <div class="card-perso-label">Haku</div>
+            </div>
+            <div class="card-back card-back-perso">
+              <p><strong>🐉 Haku</strong><br>Mystérieux apprenti sorcier au service de Yubaba. En réalité, c'est l'esprit d'une rivière — et un ami d'enfance oublié de Chihiro.</p>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="card card-perso">
+          <div class="card-inner">
+            <div class="card-front card-front-perso" style="background-image: url(image/Yubaba.webp); background-size: cover; background-position: center top;">
+              <div class="card-perso-label">Yubaba</div>
+            </div>
+            <div class="card-back card-back-perso">
+              <p><strong>🧙 Yubaba</strong><br>Sorcière dirigeant les thermes d'une main de fer. Elle vole les noms pour contrôler ses employés — mais cache aussi un amour féroce pour son fils Bô.</p>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="card card-perso">
+          <div class="card-inner">
+            <div class="card-front card-front-perso" style="background-image: url(image/Kamaji.jpg); background-size: cover; background-position: center top;">
+              <div class="card-perso-label">Kamaji</div>
+            </div>
+            <div class="card-back card-back-perso">
+              <p><strong>🕷️ Kamaji</strong><br>Vieillard aux six bras qui gère les chaudières des thermes. Bourru en apparence, il aide Chihiro discrètement — l'une des figures paternelles du film.</p>
+            </div>
+          </div>
+        </div>
+ 
+        <div class="card card-perso">
+          <div class="card-inner">
+            <div class="card-front card-front-perso" style="background-image: url(image/Kaonashi.jpeg); background-size: cover; background-position: center top;">
+              <div class="card-perso-label">Kaonashi</div>
+            </div>
+            <div class="card-back card-back-perso">
+              <p><strong>🎭 Kaonashi</strong><br>Le « Sans-Visage » est une créature solitaire et vide qui absorbe les désirs des autres. Il représente la solitude et la manipulation par l'argent.</p>
+            </div>
+          </div>
+        </div>
+ 
+      </div>
+ <br>
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 2
+  ============================================================ -->
+  <section id="section-2" class="section-2">
+
+    <div class="cadre" id="grand">
+      <h2>Le château ambulant</h2>
+      <p>
+        Sophie, une jeune modiste timide, est maudite par la Sorcière des Landes qui la transforme en vieille femme de 90 ans. Elle trouve refuge dans le château ambulant de l'étrange et séduisant sorcier Hauru. Aidée par Calcifer, un démon du feu lié à Hauru par un  contrat, Sophie cherche à briser le sort qui pèse sur elle. <br> <br>
+
+Adaptation du roman de Diana Wynne Jones, Le Château Ambulant est une déclaration pacifiste portée par un univers steampunk féérique. Miyazaki y tisse une histoire d'amour et de liberté autour du thème du vieillissement et de la guerre, dans un décor mêlant l'Europe de la Belle Époque et la magie la plus pure.
+      </p>
+      <br>
+
+<div class="cadre" id="moyen">
+        <p><strong>
+        "Voici une des chanson du film que je préfère". 
+        <br>
+        <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3Lsdp3mbD27MjxvTeFm0v3?utm_source=generator" width="55%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+<br>
+        </strong>
+      </p>
+      </div>
+
+
+      <!-- CARROUSSEL -->
+      <br>
+      <br>
+      <h2>Les plus beaux visuels</h2>
+ 
+      <div class="carousel-evenements" id="carouselEvenements">
+ 
+        <!-- Slides -->
+        <div class="carousel-track" id="carouselTrack">
+
+  <div class="carousel-slide active">
+    <img src="image/Image4 chateau.avif" alt="Le Château Ambulant">
+    <div class="carousel-caption">
+      <span class="carousel-tag">Château</span>
+      <h3>Le Château Ambulant</h3>
+      <p>Le célèbre château de Hauru en mouvement.</p>
+    </div>
+  </div>
+
+  <div class="carousel-slide">
+    <img src="image/Image1.webp" alt="Hauru">
+    <div class="carousel-caption">
+      <span class="carousel-tag">Magie</span>
+      <h3>Hauru</h3>
+      <p>Le mystérieux sorcier aux multiples visages.</p>
+    </div>
+  </div>
+
+  <div class="carousel-slide">
+    <img src="image/hauru-sophie.jpg" alt="Sophie">
+    <div class="carousel-caption">
+      <span class="carousel-tag">Héroïne</span>
+      <h3>Sophie</h3>
+      <p>Une jeune femme transformée par un sortilège.</p>
+    </div>
+  </div>
+
+  <div class="carousel-slide">
+    <img src="image/calcifer.webp" alt="Calcifer">
+    <div class="carousel-caption">
+      <span class="carousel-tag">Esprit du feu</span>
+      <h3>Calcifer</h3>
+      <p>Le cœur magique du château ambulant.</p>
+    </div>
+  </div>
+
+</div>
+ 
+        </div><!-- /.carousel-track -->
+ 
+        <!-- Boutons précédent / suivant -->
+        <button class="carousel-btn carousel-btn--prev" id="prevBtn" aria-label="Précédent">&#8249;</button>
+        <button class="carousel-btn carousel-btn--next" id="nextBtn" aria-label="Suivant">&#8250;</button>
+ 
+        <!-- Indicateurs (points) -->
+        <div class="carousel-dots" id="carouselDots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+          <span class="dot" data-index="3"></span>
+        </div>
+ 
+      </div><!-- /.carousel-evenements -->
+    </div><!-- /.cadre -->
+
+  </section>
+
+
+  <!-- ============================================================
+       SECTION 3
+  ============================================================ -->
+  <section id="section-3" class="mono-section">
+ 
+  <!-- HERO TITRE -->
+  <div class="mono-hero">
+    <div class="mono-hero-overlay"></div>
+    <div class="mono-hero-text">
+      <p class="mono-eyebrow">Princesse</p>
+      <h2 class="mono-titre">Mononoke</h2>
+      <p class="mono-meta">1997 &nbsp;|&nbsp; 2h 14min &nbsp;|&nbsp; Animation &nbsp;|&nbsp; Langue : japonais</p>
+    </div>
+  </div>
+ 
+  <!-- SYNOPSIS -->
+  <div class="mono-synopsis">
+    <div class="mono-affiche">
+      <img src="image/affiche mononoké.jpg"/>
+    </div>
+    <div class="mono-synopsis-texte">
+      <p class="mono-credit">Réalisé par <strong>Hayao Miyazaki</strong></p>
+      
+      <p class="mono-desc">
+        Le jeune prince Ashitaka, maudit lors d'un combat contre un dieu-sanglier démoniaque, part en quête d'un remède à l'ouest. Il se retrouve au cœur d'un conflit violent opposant les humains de la Cité de Fer, conduits par la redoutable Dame Eboshi et les dieux de la forêt, défendus par San, la Princesse Mononoké, une jeune femme élevée par les loups. Entre les deux camps, Ashitaka cherche une voie de paix… qui n'existe peut-être pas.
+      </p>
+    </div>
+  </div>
+
+  <div class="mono-avis">
+<p><strong>
+  Mon avis sur le film
+</strong>
+</p>
+ </div>
+
+ <div class="mono-avis-texte">
+<p>
+Parmi les trois films que je présente sur ce site, Princesse Mononoké est sans doute le plus difficile à aborder et paradoxalement, le plus marquant une fois qu'on l'a vu.<br>
+Ce qui frappe d'emblée, c'est que le film refuse les oppositions trop simples entre bien et mal.<br>
+Miyazaki aurait pu faire un film simple : les humains sont méchants, la nature est bonne. Il ne le fait pas. Dame Eboshi, qui détruit la forêt, est aussi celle qui recueille les lépreux et libère les femmes esclaves. San, qui défend les dieux animaux, est consumée par une haine aveugle.<br>
+Personne n'a tort.<br>
+Personne n'a entièrement raison.<br><br>
+C'est rare dans le cinéma d'animation, et c'est courageux.
+Le film est aussi visuellement saisissant, les dieux-animaux, le cerf-dieu aux bois lumineux, la forêt envahie de kodamas blancs. Mais contrairement aux autres films Ghibli, la beauté ici coexiste avec une violence frontale assumée. Miyazaki ne détourne pas la caméra. Il veut qu'on ressente le coût réel de la guerre.<br>
+Ce que j'aime le plus, c'est qu'il n'y a pas de happy ending classique. La forêt est abîmée. Les morts ne reviennent pas. Et pourtant quelque chose renaît. C'est une fin honnête, pas une consolation facile.<br>
+Princesse Mononoké est le film de Miyazaki qui vieillit le mieux, parce qu'il parle de quelque chose d'universel et d'urgent : la coexistence impossible entre le progrès humain et la nature sauvage. En 1997, c'était une métaphore. En 2026, ça ressemble à un constat.
+</p>
+ </div>
+
+  <!-- GRILLE D'IMAGES -->
+  <div class="mono-grille">
+    <img src="image/princesse mononoke 1.jpg"/>
+    <img src="image/Princesse mononoké 2.jpg"/>
+    <img src="image/princesse mononoké 3.jpg"/>
+    <img src="image/princesse mononké 4.jpg"/>
+    <img src="image/princesse mononké 5.jpg"/>
+    <img src="image/princesse mononké 6.jpg"/>
+  </div>
+ 
+ 
+  <!-- CITATION -->
+  <div class="mono-citation">
+    <p>« Vis. Vis et combats. »</p>
+    <span>— Ashitaka, <em>Princesse Mononoké</em></span>
+  </div>
+ 
+</section>
+ 
+
+  <!-- ============================================================
+       FOOTER (PIED DE PAGE)
+  ============================================================ -->
+  <footer>
+    <p>© Site Web de Jeanne Lodoïsk 2E — Tous droits réservés</p>
+    <!-- Ancre qui ramène au tout début de la page (id="haut" sur le <body>) -->
+    <p>
+      <a href="#haut">↑ Retour en haut</a>
+    </p>
+  </footer>
+
+<script>
+const track = document.getElementById('carouselTrack');
+const slides = track.querySelectorAll('.carousel-slide');
+const dots = document.querySelectorAll('.dot');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+
+let current = 0;
+
+function goTo(index) {
+  slides[current].classList.remove('active');
+  dots[current].classList.remove('active');
+
+  current = (index + slides.length) % slides.length;
+
+  slides[current].classList.add('active');
+  dots[current].classList.add('active');
+}
+
+prevBtn.addEventListener('click', () => {
+  goTo(current - 1);
+});
+
+nextBtn.addEventListener('click', () => {
+  goTo(current + 1);
+});
+
+dots.forEach(dot => {
+  dot.addEventListener('click', () => {
+    goTo(Number(dot.dataset.index));
+  });
+});
+
+setInterval(() => {
+  goTo(current + 1);
+}, 4000);
+</script>
+</body>
+</html>
